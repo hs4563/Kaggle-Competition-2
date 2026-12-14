@@ -77,4 +77,4 @@ Training uses `train.csv` only. `validation.csv` is used only for evaluation and
 
 ## AI assistance and external code
 
-The notebooks, `common.py` and `predict.py` were written with the help of Claude (Anthropic), an AI assistant, which also helped analyse training logs and draft the report. I ran all experiments on Kaggle and checked the results. The project uses the open-source libraries Hugging Face Transformers, TRL, PEFT, Accelerate and Datasets.
+The notebooks, `common.py` and `predict.py` were written with the help of Claude (Anthropic). I ran all experiments on Kaggle and got the results. The project uses the open-source libraries Hugging Face Transformers, TRL, PEFT, Accelerate and Datasets.
