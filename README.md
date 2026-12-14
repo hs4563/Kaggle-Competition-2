@@ -1,4 +1,4 @@
-# Arithmetic Reasoning with LoRA and GRPO (NYU Tandon DL F26, Project 2)
+# Arithmetic Reasoning with LoRA and GRPO 
 
 **Author:** Haichen Si (hs4563) · **Kaggle team:** Haichen Si
 
